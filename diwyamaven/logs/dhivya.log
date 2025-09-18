@@ -1,0 +1,8 @@
+[INFO ] 2024-01-29 11:53:00.500 [main] kw - visited website
+[INFO ] 2024-01-29 11:53:00.504 [main] kw - going to click n checkboxes
+[WARN ] 2024-01-29 11:53:21.266 [main] kw - check box may not be visible
+[INFO ] 2024-01-29 11:53:24.641 [main] kw - closing
+[INFO ] 2024-01-29 12:01:02.439 [main] kw - visited website
+[INFO ] 2024-01-29 12:01:02.445 [main] kw - going to click n checkboxes
+[WARN ] 2024-01-29 12:01:02.475 [main] kw - check box may not be visible
+[INFO ] 2024-01-29 12:01:05.927 [main] kw - closing
